@@ -21,7 +21,10 @@ public class Vacanze {
 
 	// metodo che stampa i giorni di ferie spettanti
 	public void mostraGiorniVacanze() {
-		if (anniDiServizio <= 5) {
+		if (anniDiServizio < 0) {
+			// gli anni negativi non esistono: messaggio di errore
+			System.out.println("Errore: anni di servizio non validi (" + anniDiServizio + ")");
+		} else if (anniDiServizio <= 5) {
 			// gli anni di servizio fanno da indice dell'array
 			System.out.println("Anni di servizio: " + anniDiServizio + " - Giorni di ferie: " + giorniVacanze[anniDiServizio]);
 		} else {
